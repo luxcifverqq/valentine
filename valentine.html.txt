@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>هل تحبني؟ ❤️</title>
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  margin-top:100px;
+  background:#ffe6f0;
+}
+button{
+  font-size:20px;
+  padding:10px 25px;
+  margin:10px;
+  cursor:pointer;
+  border:none;
+  border-radius:10px;
+}
+#yesBtn{
+  background:#ff4da6;
+  color:white;
+}
+#noBtn{
+  background:#ccc;
+}
+</style>
+</head>
+<body>
+
+<h1>هل تحبني؟ ❤️</h1>
+
+<button id="yesBtn">نعم</button>
+<button id="noBtn">لا</button>
+
+<script>
+let yesSize = 20;
+
+document.getElementById("noBtn").addEventListener("click", function(){
+  yesSize += 15;
+  document.getElementById("yesBtn").style.fontSize = yesSize + "px";
+});
+
+document.getElementById("yesBtn").addEventListener("click", function(){
+  document.body.innerHTML = "<h1>كنت أعرف أنك تحبني 😍💖</h1>";
+});
+</script>
+
+</body>
+</html>
